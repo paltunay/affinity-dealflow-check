@@ -1,0 +1,15 @@
+# Local cache written at runtime — refreshed every 24h
+.affinity_dealflow_check_cache.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
